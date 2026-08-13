@@ -14,7 +14,7 @@ export const SUPABASE_URL = getEnvVar("VITE_SUPABASE_URL");
 export const SUPABASE_PUBLISHABLE_KEY =
   getEnvVar("VITE_SUPABASE_PUBLISHABLE_KEY") ||
   getEnvVar("VITE_SUPABASE_ANON_KEY");
-export const STORAGE_BUCKET = "website-images";
+export const STORAGE_BUCKET = "documents";
 
 let supabaseClientInstance: SupabaseClient | null = null;
 
